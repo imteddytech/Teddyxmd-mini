@@ -1,30 +1,4 @@
-<div align="center">
-
-```
- ██████╗██╗   ██╗██████╗ ███████╗██████╗ ███████╗███████╗ ██████╗██████╗ ██████╗  ██████╗ 
-██╔════╝╚██╗ ██╔╝██╔══██╗██╔════╝██╔══██╗██╔════╝██╔════╝██╔════╝██╔══██╗██╔══██╗██╔═══██╗
-██║      ╚████╔╝ ██████╔╝█████╗  ██████╔╝███████╗█████╗  ██║     ██████╔╝██████╔╝██║   ██║
-██║       ╚██╔╝  ██╔══██╗██╔══╝  ██╔══██╗╚════██║██╔══╝  ██║     ██╔═══╝ ██╔══██╗██║   ██║
-╚██████╗   ██║   ██████╔╝███████╗██║  ██║███████║███████╗╚██████╗██║     ██║  ██║╚██████╔╝
- ╚═════╝   ╚═╝   ╚═════╝ ╚══════╝╚═╝  ╚═╝╚══════╝╚══════╝ ╚═════╝╚═╝     ╚═╝  ╚═╝ ╚═════╝ 
-```
-
-```
-╔══════════════════════════════════════════════════════════════════════════╗
-║   ⚡  𝗖𝗬𝗕𝗘𝗥𝗦𝗘𝗖𝗣𝗥𝗢  —  WhatsApp Multi-Session Enterprise Bot  ⚡     ║
-║              Crafted with precision by  𝗚𝗔𝗠𝗘𝗖𝗛𝗔𝗡𝗚𝗘𝗥™                  ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
-
-[![Version](https://img.shields.io/badge/VERSION-1.0.1-00ff41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/msarim21/cybersecweb)
-[![Node](https://img.shields.io/badge/NODE-22.x-00ff41?style=for-the-badge&logo=nodedotjs&logoColor=black)](https://nodejs.org)
-[![License](https://img.shields.io/badge/LICENSE-MIT-ff003c?style=for-the-badge)](LICENSE)
-[![Platform](https://img.shields.io/badge/PLATFORM-WhatsApp%20MD-25D366?style=for-the-badge&logo=whatsapp&logoColor=black)](https://whatsapp.com)
-[![Telegram](https://img.shields.io/badge/SUPPORT-Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/teddy-xmd-mini7)
-[![Stars](https://img.shields.io/github/stars/msarim21/cybersecweb?style=for-the-badge&color=00ff41&labelColor=000000)](https://github.com/msarim21/cybersecweb/stargazers)
-[![Forks](https://img.shields.io/github/forks/msarim21/cybersecweb?style=for-the-badge&color=ff003c&labelColor=000000)](https://github.com/msarim21/cybersecweb/network)
-
-<img src="https://files.catbox.moe/smv12k.jpeg" width="420" />
+ 
 
 > **🛡️ Built for security. Engineered for performance. Designed for dominance.**
 > *A full-stack WhatsApp bot management system with 500+ commands, real-time web dashboard, multi-session support, and enterprise-grade security — all in one.*
