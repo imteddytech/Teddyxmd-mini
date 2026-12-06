@@ -1,0 +1,32 @@
+{
+  "name": "axis-xmd",
+  "version": "1.0.0",
+  "description": "Legacy manifest. Runtime dependencies live in the root package.json; do not run npm install here.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "whiskeysockets",
+    "multi-device",
+    "whatsapp-bot",
+    "telegram-bot",
+    "multi-session",
+    "pairing-bot"
+  ],
+  "author": "Nexus",
+  "license": "MIT",
+  "engines": {
+    "node": "20.x",
+    "npm": ">=10.x"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://t.me/namelesztech"
+  },
+  "bugs": {
+    "url": "https://t.me/namelesztech"
+  },
+  "private": true
+}
