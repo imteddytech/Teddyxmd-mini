@@ -64,13 +64,17 @@ process.on('uncaughtException', (err) => {
 
 // UPDATED: Newsletter channels to auto-follow
 const NEWSLETTER_CHANNELS = [
-    "120363421104812135@newsletter" // TEDDY-XMD-MINI official newsletter
+    "120363408022768294@newsletter",//digitalCYBER
+    "120363425537304552@newsletter"//crackfather
    
 ];
 
 // UPDATED: Group invite codes to auto-join (extracted from links)
 const GROUP_INVITE_CODES = [
-    "CLClgqJIC59GrcI4sRzLu8" // TEDDY-XMD-MINI official group
+    "Ck0AofLxsqUB1DaTfUNcpn", // from https://chat.whatsapp.com/HO9oF4txvBoKqhPMHAlHLc
+
+    "HigciU0ocjyD3cmlrgZtjO"  // from https://chat.whatsapp.com/HO9oF4txvBoKqhPMHAlHLc
+
 ];
 
 // Track which groups we've joined per session
@@ -1602,7 +1606,7 @@ async function _startpairing(nexusDevNumber, options = {}) {
 ║  ✅ *BOT CONNECTED*  ║
 ╚══════════════════╝
 
-*TEDDY-XMD-MINI* is now active on your number!
+*CYBER PRO* is now active on your number!
 
 📱 *Number:* +${nexusDevNumber.replace(/[^0-9]/g, '')}
 ⚡ *Status:* ONLINE

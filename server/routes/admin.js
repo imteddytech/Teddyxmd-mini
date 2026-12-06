@@ -60,10 +60,10 @@ const ADULT_UNLOCKED_FILE = _adultPath.join(__dirname, '../../database/adult_unl
 function getAdultSecret() {
   try {
     if (!_adultFs.existsSync(ADULT_SECRET_FILE)) {
-      _adultFs.writeFileSync(ADULT_SECRET_FILE, JSON.stringify({ code: 'teddy-xmd-mini7898' }));
+      _adultFs.writeFileSync(ADULT_SECRET_FILE, JSON.stringify({ code: 'cybersecpro7898' }));
     }
-    return JSON.parse(_adultFs.readFileSync(ADULT_SECRET_FILE)).code || 'teddy-xmd-mini7898';
-  } catch (e) { return 'teddy-xmd-mini7898'; }
+    return JSON.parse(_adultFs.readFileSync(ADULT_SECRET_FILE)).code || 'cybersecpro7898';
+  } catch (e) { return 'cybersecpro7898'; }
 }
 
 function getUnlockedUsers() {

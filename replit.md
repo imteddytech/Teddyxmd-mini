@@ -1,4 +1,4 @@
-# TEDDY-XMD-MINI — Futuristic Cyberpunk SaaS Platform
+# CYBERSECPRO — Futuristic Cyberpunk SaaS Platform
 
 ## What this project is
 A full-stack futuristic cyberpunk SaaS web application. Features holographic UI, bot number management, JWT authentication, admin dashboard, and PostgreSQL database (Replit built-in).

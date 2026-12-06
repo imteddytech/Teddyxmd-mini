@@ -1,4 +1,30 @@
- 
+<div align="center">
+
+```
+ ██████╗██╗   ██╗██████╗ ███████╗██████╗ ███████╗███████╗ ██████╗██████╗ ██████╗  ██████╗ 
+██╔════╝╚██╗ ██╔╝██╔══██╗██╔════╝██╔══██╗██╔════╝██╔════╝██╔════╝██╔══██╗██╔══██╗██╔═══██╗
+██║      ╚████╔╝ ██████╔╝█████╗  ██████╔╝███████╗█████╗  ██║     ██████╔╝██████╔╝██║   ██║
+██║       ╚██╔╝  ██╔══██╗██╔══╝  ██╔══██╗╚════██║██╔══╝  ██║     ██╔═══╝ ██╔══██╗██║   ██║
+╚██████╗   ██║   ██████╔╝███████╗██║  ██║███████║███████╗╚██████╗██║     ██║  ██║╚██████╔╝
+ ╚═════╝   ╚═╝   ╚═════╝ ╚══════╝╚═╝  ╚═╝╚══════╝╚══════╝ ╚═════╝╚═╝     ╚═╝  ╚═╝ ╚═════╝ 
+```
+
+```
+╔══════════════════════════════════════════════════════════════════════════╗
+║   ⚡  𝗖𝗬𝗕𝗘𝗥𝗦𝗘𝗖𝗣𝗥𝗢  —  WhatsApp Multi-Session Enterprise Bot  ⚡     ║
+║              Crafted with precision by  𝗚𝗔𝗠𝗘𝗖𝗛𝗔𝗡𝗚𝗘𝗥™                  ║
+╚══════════════════════════════════════════════════════════════════════════╝
+```
+
+[![Version](https://img.shields.io/badge/VERSION-1.0.1-00ff41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/msarim21/cybersecweb)
+[![Node](https://img.shields.io/badge/NODE-22.x-00ff41?style=for-the-badge&logo=nodedotjs&logoColor=black)](https://nodejs.org)
+[![License](https://img.shields.io/badge/LICENSE-MIT-ff003c?style=for-the-badge)](LICENSE)
+[![Platform](https://img.shields.io/badge/PLATFORM-WhatsApp%20MD-25D366?style=for-the-badge&logo=whatsapp&logoColor=black)](https://whatsapp.com)
+[![Telegram](https://img.shields.io/badge/SUPPORT-Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/cybersecpro7)
+[![Stars](https://img.shields.io/github/stars/msarim21/cybersecweb?style=for-the-badge&color=00ff41&labelColor=000000)](https://github.com/msarim21/cybersecweb/stargazers)
+[![Forks](https://img.shields.io/github/forks/msarim21/cybersecweb?style=for-the-badge&color=ff003c&labelColor=000000)](https://github.com/msarim21/cybersecweb/network)
+
+<img src="https://files.catbox.moe/smv12k.jpeg" width="420" />
 
 > **🛡️ Built for security. Engineered for performance. Designed for dominance.**
 > *A full-stack WhatsApp bot management system with 500+ commands, real-time web dashboard, multi-session support, and enterprise-grade security — all in one.*
@@ -26,11 +52,11 @@
 
 ## ◈ 01 — SYSTEM OVERVIEW
 
-**TEDDY-XMD-MINI** is a production-ready, multi-session WhatsApp bot platform built on the Baileys MD protocol. It ships with a complete web management panel — including user accounts, license management, bot controls, admin dashboard, and real-time session monitoring — all secured and containerized.
+**CYBERSECPRO** is a production-ready, multi-session WhatsApp bot platform built on the Baileys MD protocol. It ships with a complete web management panel — including user accounts, license management, bot controls, admin dashboard, and real-time session monitoring — all secured and containerized.
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                    TEDDY-XMD-MINI ARCHITECTURE                      │
+│                    CYBERSECPRO ARCHITECTURE                      │
 │                                                                  │
 │  ┌─────────────┐    ┌──────────────┐    ┌────────────────────┐  │
 │  │  React Web  │◄──►│ Express API  │◄──►│  Baileys WA Core   │  │
@@ -167,9 +193,9 @@ Edit both `.env` files with your credentials (see [Section 10](#-10--environment
 Edit `setting/config.js` to set your owner number, bot name, and preferences:
 
 ```js
-global.owner = "254799963583"   // Your WhatsApp number (no +)
-global.BOT_NAME = "TEDDY-XMD-MINI"  // Bot display name
-global.botName  = "TEDDY-XMD-MINI"
+global.owner = "923XXXXXXXXX"   // Your WhatsApp number (no +)
+global.BOT_NAME = "CYBERSECPRO"  // Bot display name
+global.botName  = "CYBERSECPRO"
 global.author   = "GAMECHANGER"
 ```
 
@@ -203,7 +229,7 @@ pm2 startup
 
 ## ◈ 07 — WEB PANEL
 
-The TEDDY-XMD-MINI web panel gives you full control over all your bots from a single browser interface.
+The CYBERSECPRO web panel gives you full control over all your bots from a single browser interface.
 
 ### User Dashboard
 - Add and manage multiple WhatsApp numbers
@@ -225,7 +251,7 @@ The TEDDY-XMD-MINI web panel gives you full control over all your bots from a si
 |---|---|
 | Local Dev | `http://localhost:5000` |
 | Heroku | `https://your-app.herokuapp.com` |
-| Custom Domain | `https://teddy-xmd-mini.site` |
+| Custom Domain | `https://cybersecpro.site` |
 
 ---
 
@@ -280,7 +306,7 @@ pm2 save && pm2 startup
 | Variable | Default | Description |
 |---|---|---|
 | `global.owner` | `8615507967005` | Owner WhatsApp number |
-| `global.BOT_NAME` | `TEDDY-XMD-MINI` | Bot display name |
+| `global.BOT_NAME` | `CYBERSECPRO` | Bot display name |
 | `global.author` | `GAMECHANGER` | Bot author name |
 | `global.xprefix` | `.` | Command prefix |
 | `global.autoread` | `true` | Auto-read messages |
@@ -305,15 +331,15 @@ Create `.env` in the root and `server/.env` with the following:
 
 **Root `.env`**
 ```env
-MONGODB_URI=mongodb+srv://user:password@cluster.mongodb.net/teddy-xmd-mini
+MONGODB_URI=mongodb+srv://user:password@cluster.mongodb.net/cybersecpro
 SESSION_SECRET=your_super_secret_here
 ```
 
 **`server/.env`**
 ```env
-MONGODB_URI=mongodb+srv://user:password@cluster.mongodb.net/teddy-xmd-mini
+MONGODB_URI=mongodb+srv://user:password@cluster.mongodb.net/cybersecpro
 JWT_SECRET=your_jwt_secret_key
-DATABASE_URL=postgresql://user:password@host:5432/teddy-xmd-mini
+DATABASE_URL=postgresql://user:password@host:5432/cybersecpro
 PORT=5000
 NODE_ENV=production
 ```
@@ -324,7 +350,7 @@ NODE_ENV=production
 
 ## ◈ 11 — SECURITY
 
-TEDDY-XMD-MINI is built with security as a first-class concern:
+CYBERSECPRO is built with security as a first-class concern:
 
 - **JWT Tokens** — all API endpoints are protected with signed JWT authentication
 - **bcrypt Hashing** — passwords are hashed with bcrypt (salt rounds: 12)
@@ -338,7 +364,7 @@ TEDDY-XMD-MINI is built with security as a first-class concern:
 ### Reporting Vulnerabilities
 
 Found a security issue? Contact us privately:
-- Telegram: [@teddy-xmd-mini7](https://t.me/teddy-xmd-mini7)
+- Telegram: [@cybersecpro7](https://t.me/cybersecpro7)
 
 ---
 
@@ -349,24 +375,24 @@ Found a security issue? Contact us privately:
 | Role | Handle |
 |---|---|
 | 🛠️ Developer & Architect | **GAMECHANGER** |
-| 🌐 Platform | **TEDDY-XMD-MINI** |
+| 🌐 Platform | **CYBERSECPRO** |
 | 📡 WhatsApp Engine | [@whiskeysockets/baileys](https://github.com/WhiskeySockets/Baileys) |
-| 💬 Support | [Telegram @teddy-xmd-mini7](https://t.me/teddy-xmd-mini7) |
-| 🌍 Website | [teddy-xmd-mini.site](https://teddy-xmd-mini.site) |
+| 💬 Support | [Telegram @cybersecpro7](https://t.me/cybersecpro7) |
+| 🌍 Website | [cybersecpro.site](https://cybersecpro.site) |
 
 ---
 
 ```
 ╔═══════════════════════════════════════════════════╗
-║     TEDDY-XMD-MINI  —  Secure. Powerful. Reliable.   ║
+║     CYBERSECPRO  —  Secure. Powerful. Reliable.   ║
 ║          Built by GAMECHANGER™  •  2024–2026       ║
 ╚═══════════════════════════════════════════════════╝
 ```
 
-[![Telegram](https://img.shields.io/badge/JOIN-Telegram%20Channel-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/teddy-xmd-mini7)
+[![Telegram](https://img.shields.io/badge/JOIN-Telegram%20Channel-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/cybersecpro7)
 [![GitHub](https://img.shields.io/badge/STAR-GitHub%20Repo-00ff41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/msarim21/cybersecweb)
 
-*© 2024–2026 TEDDY-XMD-MINI. All rights reserved.*
+*© 2024–2026 CYBERSECPRO. All rights reserved.*
 
 </div>
 

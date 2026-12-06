@@ -1,4 +1,4 @@
-# TEDDY-XMD-MINI — production image (Railway / any Docker host)
+# CYBERSECPRO — production image (Railway / any Docker host)
 FROM node:22-bookworm-slim
 
 ENV NODE_ENV=production \

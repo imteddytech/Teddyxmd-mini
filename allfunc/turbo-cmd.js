@@ -31,11 +31,11 @@ function buildMenuText({ pushname, prefix, sender, botMode, totalCommands }) {
     const ram = `${((os.totalmem() - os.freemem()) / 1073741824).toFixed(1)}GB / ${(os.totalmem() / 1073741824).toFixed(1)}GB`;
     const senderTag = String(sender || '').split('@')[0].split(':')[0];
 
-    return `┏━━◆ *TEDDY-XMD-MINI - 𝐌𝐀𝐈𝐍 𝐌𝐄𝐍𝐔* ◆━━┓
+    return `┏━━◆ *TEDDY-XMD - 𝐌𝐀𝐈𝐍 𝐌𝐄𝐍𝐔* ◆━━┓
 ┃ ⧎ ʜᴇʟʟᴏ  ${pushname}
-┃ ⧎ ʙᴏᴛ ɴᴀᴍᴇ 「 *TEDDY-XMD-MINI* 」
+┃ ⧎ ʙᴏᴛ ɴᴀᴍᴇ 「 *TEDDY-XMD* 」
 ┃ ⧎ ᴠᴇʀsɪᴏɴ : *1.1*
-┃ ⧎ ᴏᴡɴᴇʀ : *Teddy Tech Inc*
+┃ ⧎ ᴏᴡɴᴇʀ : *GAME CHANGER*
 ┃ ⧎ ᴍᴏᴅᴇ : *${botMode}*
 ┃ ⧎ ʀᴜɴᴛɪᴍᴇ : ${uptime}
 ┃ ⧎ ᴘʀᴇғɪx : 「 ${prefix} 」
@@ -44,11 +44,11 @@ function buildMenuText({ pushname, prefix, sender, botMode, totalCommands }) {
 ┃ *${greeting}*, @${senderTag}
 ┗━━━━━━━━━━━━━━━━━━━━┛
 
-┏━━◆ *TEDDY-XMD-MINI - 𝐌𝐄𝐍𝐔 𝐂𝐀𝐓𝐄𝐆𝐎𝐑𝐈𝐄𝐒* ◆━━┓
+┏━━◆ *TEDDY-XMD - 𝐌𝐄𝐍𝐔 𝐂𝐀𝐓𝐄𝐆𝐎𝐑𝐈𝐄𝐒* ◆━━┓
 ${_menuCategories(prefix, false)}
 ┗━━━━━━━━━━━━━━━━━━━━┛
 
-⚙️ *Powered by ❖ Teddy Tech Inc ❖* | © 2026`;
+⚙️ *Powered by ❖ 𝐂𝐘𝐁𝐄𝐑 𝐒𝐄𝐂 𝐏𝐑𝐎 ❖* | © 2026`;
 }
 
 // NOTE: 'menu' and 'cyber' removed from turbo set.
@@ -95,12 +95,12 @@ async function tryTurboCommand(devtrust, m, ctx) {
 
     if (cmd === 'ping' || cmd === 'speed') {
         const _t1 = Date.now();
-        await send({ text: `⚡ *TEDDY-XMD-MINI Ping*\n\n📡 Calculating...` });
+        await send({ text: `⚡ *TEDDY-XMD Ping*\n\n📡 Calculating...` });
         const _ms = Date.now() - _t1;
         const up = process.uptime();
         const h = Math.floor(up / 3600);
         const min = Math.floor((up % 3600) / 60);
-        await send({ text: `⚡ *TEDDY-XMD-MINI BOT - PING*\n\n📡 Response: *${_ms}ms*\n⏱ Uptime: ${h}h ${min}m\n✅ Bot is Online!` });
+        await send({ text: `⚡ *TEDDY-XMD BOT - PING*\n\n📡 Response: *${_ms}ms*\n⏱ Uptime: ${h}h ${min}m\n✅ Bot is Online!` });
         return true;
     }
 
@@ -109,7 +109,7 @@ async function tryTurboCommand(devtrust, m, ctx) {
         const h = Math.floor(up / 3600);
         const min = Math.floor((up % 3600) / 60);
         const sec = Math.floor(up % 60);
-        await send({ text: `✅ *TEDDY-XMD-MINI BOT ALIVE*\n\n⏱ Uptime: ${h}h ${min}m ${sec}s\n🤖 Mode: ${ctx.botMode || 'PUBLIC'}` });
+        await send({ text: `✅ *TEDDY-XMD BOT ALIVE*\n\n⏱ Uptime: ${h}h ${min}m ${sec}s\n🤖 Mode: ${ctx.botMode || 'PUBLIC'}` });
         return true;
     }
 

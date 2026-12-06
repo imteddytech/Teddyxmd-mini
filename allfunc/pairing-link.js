@@ -30,7 +30,7 @@ async function linkNumberOnWebConnect(nexusDevNumber) {
             return { linked: false, reason: 'no_pairing_owner' };
         }
 
-        const botName = pst?.pairingBotName || 'TEDDY-XMD-MINI';
+        const botName = pst?.pairingBotName || 'CYBER-BOT';
         const saved = await addNumber(
             nexusDevNumber.includes('@') ? nexusDevNumber : `${cleanNum}@s.whatsapp.net`,
             botName,

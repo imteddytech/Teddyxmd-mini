@@ -2,9 +2,11 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 
-const HERO_IMG = '/teddy-xmd-mini_hero.jpeg';
-const CONTACT = '+8615507967005';
-const INSTAGRAM = 'https://www.instagram.com/cyber_sec_pro';
+const HERO_IMG = 'https://i.ibb.co/hxHJKd6f/8f812382e310.jpg';
+const CONTACT = '+254799963583';
+const WHATSAPP_CHANNEL = 'https://whatsapp.com/channel/0029VbBXuGe4yltMLngL582d';
+const WHATSAPP_GROUP = 'https://chat.whatsapp.com/CLClgqJIC59GrcI4sRzLu8';
+const DEVELOPER_LINK = 'https://whatsapp.com/channel/0029VbBXuGe4yltMLngL582d';
 
 const MatrixRain = () => {
   const canvasRef = useRef(null);
@@ -196,7 +198,7 @@ const PRICING = [
 
 const TESTIMONIALS = [
   { name: 'Alex_X', role: 'Bot Developer', text: 'TEDDY-XMD-MINI transformed how I manage my bot infrastructure. Clean and easy to use.', rating: 5, color: '#22d3ee' },
-  { name: 'CyberNinja', role: 'Tech Lead', text: 'Best SaaS platform I\'ve ever used. The security features are unmatched in every way.', rating: 5, color: '#8b5cf6' },
+  { name: 'TeddyOps', role: 'Tech Lead', text: 'Best SaaS platform I\'ve ever used. The security features are unmatched in every way.', rating: 5, color: '#8b5cf6' },
   { name: 'NexusOp', role: 'System Admin', text: 'Migrated 50+ numbers seamlessly. The admin panel is a complete game changer for teams.', rating: 5, color: '#a78bfa' },
 ];
 
@@ -366,7 +368,7 @@ export default function Landing() {
             <span className="block md:hidden">NEXT-GEN</span>
             <span className="block md:hidden text-cyan-400">BOT PLATFORM</span>
             <span className="hidden md:inline">
-              <GlitchText className="text-cyan-400">CYBER</GlitchText>
+              <GlitchText className="text-cyan-400">TEDDY-XMD</GlitchText>
               <span className="text-white">SEC</span>
               <GlitchText className="text-violet-400">PRO</GlitchText>
             </span>
@@ -710,12 +712,16 @@ export default function Landing() {
           <div className="h-px w-40 bg-gradient-to-r from-transparent via-white/10 to-transparent" />
           <div className="text-center">
             <div className="text-sm text-slate-400 mb-1">
-              Created by <span className="font-semibold text-white">TEDDY-XMD-MINI</span>
+              Powered by <span className="font-semibold text-white">Teddy Tech Inc</span>
             </div>
             <div className="text-xs text-slate-500">
               For Premium Plans:{' '}
               <a href={`https://wa.me/${CONTACT.replace(/\+/g, '')}`} target="_blank" rel="noreferrer"
                 className="text-cyan-400 hover:text-cyan-300 transition-colors">{CONTACT}</a>
+            </div>
+            <div className="flex flex-wrap justify-center gap-4 mt-3 text-xs">
+              <a href={WHATSAPP_CHANNEL} target="_blank" rel="noreferrer" className="text-cyan-400 hover:text-cyan-300">WhatsApp Channel</a>
+              <a href={WHATSAPP_GROUP} target="_blank" rel="noreferrer" className="text-cyan-400 hover:text-cyan-300">WhatsApp Group</a>
             </div>
           </div>
           <div className="flex gap-6">
@@ -728,9 +734,9 @@ export default function Landing() {
           </div>
           <div className="text-xs text-center text-slate-500">
             Web by{' '}
-            <a href={INSTAGRAM} target="_blank" rel="noreferrer"
+            <a href={DEVELOPER_LINK} target="_blank" rel="noreferrer"
               className="text-brand-400 hover:text-brand-300 transition-colors">
-              cyber_sec_pro
+              Teddy Tech Inc
             </a>
           </div>
         </div>

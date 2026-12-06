@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: teddy-xmd-mini
+    name: cybersecpro
     env: node
     region: oregon
     plan: free

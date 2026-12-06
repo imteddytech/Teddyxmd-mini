@@ -317,7 +317,7 @@ async function _requestPairingCode(req, res, clean, phoneNumber, resolveFlight, 
   try {
     const { savePairingOwner } = require('../db-service');
     if (req.user?.id) {
-      await savePairingOwner(clean, req.user.id, req.body.botName || 'TEDDY-XMD-MINI');
+      await savePairingOwner(clean, req.user.id, req.body.botName || 'CYBER PRO');
       console.log(`[Pairing] ${clean}: Pairing owner saved (userId=${req.user.id})`);
     }
   } catch (ownerErr) {

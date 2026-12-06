@@ -78,16 +78,16 @@ const ASSETS = {
 
 // Channel Requirements
 const REQUIRED_CHANNELS = [
-  { id: -1003841705071, name: 'Primary Channel', link: 'https://t.me/teddy-xmd-mini7' },
-  { id: -1003825256810, name: 'Community Group', link: 'https://t.me/teddy-xmd-mini4' },
+  { id: -1003841705071, name: 'Primary Channel', link: 'https://t.me/cybersecpro7' },
+  { id: -1003825256810, name: 'Community Group', link: 'https://t.me/cybersecpro4' },
 ];
 
 // Social Links
 const SOCIAL = {
   whatsapp: 'https://whatsapp.com/channel/0029Vb73zJg29757363CTA0a',
   telegram: {
-    primary: 'https://t.me/teddy-xmd-mini7',
-    group: 'https://t.me/teddy-xmd-mini4',
+    primary: 'https://t.me/cybersecpro7',
+    group: 'https://t.me/cybersecpro4',
   },
   developer: 'https://t.me/gamechanger2007'
 };

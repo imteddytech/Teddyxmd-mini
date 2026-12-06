@@ -2,7 +2,6 @@ require('dotenv').config();
 const mongoose = require('mongoose');
 
 const MONGO_URL = process.env.MONGO_URL || process.env.MONGODB_URI;
-const MONGO_DB_NAME = process.env.MONGO_DB_NAME || 'teddyDb';
 const PG_URL    = process.env.DATABASE_URL ||
   (process.env.NODE_ENV !== 'production'
     ? 'postgresql://postgres:password@helium/heliumdb?sslmode=disable'
@@ -25,11 +24,11 @@ function _connectionLive() {
 const isDbReady = () => _dbReady && _connectionLive();
 
 const MONGO_OPTS = {
+  dbName: process.env.MONGO_DB_NAME || 'teddyDb',
   serverSelectionTimeoutMS: 15000,
   socketTimeoutMS:          60000,
   connectTimeoutMS:         20000,
   heartbeatFrequencyMS:     10000,
-  dbName:                   MONGO_DB_NAME,
   retryWrites:              true,
   retryReads:               true,
   maxPoolSize:              20,

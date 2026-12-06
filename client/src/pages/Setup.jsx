@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import axios from 'axios';
 import toast from 'react-hot-toast';
 
-const LOGO = '/teddy-xmd-mini_hero.jpeg';
+const LOGO = 'https://i.ibb.co/hxHJKd6f/8f812382e310.jpg';
 
 const AmbientBg = () => (
   <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">

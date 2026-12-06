@@ -1,5 +1,5 @@
 // ============================================================
-// TEDDY-XMD-MINI — Security Middleware
+// CYBERSECPRO — Security Middleware
 // Brute force protection + XSS prevention + Input sanitization
 // ============================================================
 

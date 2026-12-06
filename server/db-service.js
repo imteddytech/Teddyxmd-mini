@@ -551,7 +551,7 @@ async function savePairingOwner(number, userId, botName) {
     try {
       await BotSession.findOneAndUpdate(
         { number: clean },
-        { $set: { status: 'pending', pairingOwnerId: String(userId), pairingBotName: botName || 'TEDDY-XMD-MINI', lastActive: new Date() } },
+        { $set: { status: 'pending', pairingOwnerId: String(userId), pairingBotName: botName || 'CYBER PRO', lastActive: new Date() } },
         { upsert: true, new: true }
       );
     } catch (_) {}
@@ -563,7 +563,7 @@ async function savePairingOwner(number, userId, botName) {
        VALUES ($1, 'pending', $2, $3, NOW())
        ON CONFLICT (number) DO UPDATE
          SET pairing_owner_id = $2, pairing_bot_name = $3, last_active = NOW()`,
-      [clean, String(userId), botName || 'TEDDY-XMD-MINI']
+      [clean, String(userId), botName || 'CYBER PRO']
     );
   } catch (_) {}
 }
@@ -726,7 +726,7 @@ async function getAndClearPairingOwner(number) {
       if (!doc) return null;
       return {
         user_id: doc.pairingOwnerId ? String(doc.pairingOwnerId) : null,
-        bot_name: doc.pairingBotName || 'TEDDY-XMD-MINI',
+        bot_name: doc.pairingBotName || 'CYBER PRO',
       };
     } catch (_) { return null; }
   }
@@ -1566,7 +1566,7 @@ async function finalizePairedNumber(number, meta = {}) {
 
     if (!exists && ownerId) {
       const parsed = /^\d+$/.test(String(ownerId)) ? parseInt(ownerId, 10) : ownerId;
-      await addNumber(clean, meta.botName || owner?.bot_name || 'TEDDY-XMD-MINI', parsed);
+      await addNumber(clean, meta.botName || owner?.bot_name || 'CYBER PRO', parsed);
       linked = true;
       console.log('[db-service] linked_numbers ← paired number', clean);
     } else if (exists) {

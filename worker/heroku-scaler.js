@@ -10,7 +10,7 @@
  *
  * Required env vars (set karo Heroku config mein):
  *   HEROKU_API_KEY  — apka Heroku API token
- *   HEROKU_APP_NAME — teddy-xmd-mini
+ *   HEROKU_APP_NAME — cybersecpro
  *   MAX_WORKER_DYNOS — maximum dynos allowed (default 10)
  *   BOTS_PER_DYNO    — bots per dyno for sharding (default 12)
  */
@@ -18,7 +18,7 @@
 const https = require('https');
 const chalk = require('chalk');
 
-const APP        = process.env.HEROKU_APP_NAME || 'teddy-xmd-mini';
+const APP        = process.env.HEROKU_APP_NAME || 'cybersecpro';
 const MAX_DYNOS  = parseInt(process.env.MAX_WORKER_DYNOS, 10) || 10;
 
 let _lastScaleUp   = 0;
@@ -38,7 +38,7 @@ function herokuCall(method, path, body) {
         'Authorization': 'Bearer ' + API_KEY,
         'Accept': 'application/vnd.heroku+json; version=3',
         'Content-Type': 'application/json',
-        'User-Agent': 'teddy-xmd-mini-autoscaler',
+        'User-Agent': 'cybersecpro-autoscaler',
         ...(data && { 'Content-Length': Buffer.byteLength(data) })
       }
     };

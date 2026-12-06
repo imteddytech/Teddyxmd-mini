@@ -6,10 +6,10 @@ import toast from 'react-hot-toast';
 import { useAuth } from '../contexts/AuthContext';
 import * as THREE from 'three';
 
-const LOGO = '/teddy-xmd-mini_hero.jpeg';
+const LOGO = 'https://i.ibb.co/hxHJKd6f/8f812382e310.jpg';
 
 
-// ── CYBER PULSE — Dramatic 3D Live Graph ────────────────────────────────────
+// ── TEDDY-XMD PULSE — Dramatic 3D Live Graph ────────────────────────────────────
 const TAB_CONFIG = {
   overview: { label: 'TOTAL USERS',      subLabel: 'Platform Growth',  color: '#00f5ff', hex: 0x00f5ff, fetch: () => axios.get('/api/admin/stats').then(r => r.data.totalUsers   || 0) },
   users:    { label: 'ONLINE USERS',     subLabel: 'Active Right Now', color: '#8b5cf6', hex: 0x8b5cf6, fetch: () => axios.get('/api/admin/stats').then(r => r.data.onlineUsers  || 0) },

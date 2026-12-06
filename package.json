@@ -1,7 +1,7 @@
 {
   "name": "teddy-xmd-mini",
   "version": "1.0.1",
-  "description": "TEDDY-XMD-MINI \u2014 WhatsApp Multi-Session Enterprise Bot with Web Dashboard",
+  "description": "TEDDY-XMD-MINI \u2014 WhatsApp Multi-Session Bot powered by Teddy Tech Inc",
   "main": "index.js",
   "scripts": {
     "start": "node --max-old-space-size=${NODE_HEAP_MB:-768} server/index.js",

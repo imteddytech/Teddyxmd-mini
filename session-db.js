@@ -39,7 +39,7 @@ async function updateSession(number, status, meta = {}) {
             const { isNumberInLinkedNumbers } = require('./server/db-service');
             const alreadyExists = await isNumberInLinkedNumbers(clean);
             if (!alreadyExists) {
-              await addNumber(clean, pending.bot_name || 'TEDDY-XMD-MINI', userId);
+              await addNumber(clean, pending.bot_name || 'CYBER PRO', userId);
               console.log('[session-db] ✅ Auto-saved number to linked_numbers:', clean);
             } else {
               const { getPool, isMongoMode: _isMongo } = require('./server/db');

@@ -5,7 +5,7 @@ import axios from 'axios';
 import toast from 'react-hot-toast';
 import { useAuth } from '../contexts/AuthContext';
 
-const LOGO = '/teddy-xmd-mini_hero.jpeg';
+const LOGO = 'https://i.ibb.co/hxHJKd6f/8f812382e310.jpg';
 
 const AmbientBg = () => (
   <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
@@ -66,7 +66,7 @@ export default function Login() {
             <div>
               <label className="text-sm font-medium text-slate-300 block mb-2">Email address</label>
               <input name="email" type="email" value={formData.email} onChange={handleChange}
-                className="input-neon" placeholder="operator@teddyxmd-mini" autoComplete="email" />
+                className="input-neon" placeholder="operator@cybersec.pro" autoComplete="email" />
             </div>
 
             <div>

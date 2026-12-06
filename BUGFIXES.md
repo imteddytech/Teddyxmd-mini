@@ -1,4 +1,4 @@
-# TEDDY-XMD-MINI - Bug Fixes (6 Bugs)
+# CYBERSECPRO - Bug Fixes (6 Bugs)
 
 ## Status: All Fixed & Pushed to GitHub
 
